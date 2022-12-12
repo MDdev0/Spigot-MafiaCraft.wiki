@@ -1,7 +1,3 @@
 Welcome to the Spigot-MafiaCraft wiki!
 
-This wiki is divided up into a few sections:
-1. Roles
-2. Abilities
-3. Commands
-4. Rules
+This wiki is a work in progress and may or may not be updated.
